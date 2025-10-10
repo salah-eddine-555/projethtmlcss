@@ -540,7 +540,7 @@
             padding: 5px;
             margin-bottom: 5px;
             font-size: 15px;
-            border: 1 solid #ccc;
+            border: 1px solid #ccc;
             border-radius: 6px;
         }
 
@@ -548,7 +548,7 @@
             display: block;
             margin: 10px auto;
             font-size: 13px;
-            font-weight: 13px;
+            font-weight: 500;
             width: 100%;
             border: none;
             padding: 10px 60px;
@@ -613,7 +613,7 @@
         .d1>div button{
             margin: 10px auto;
             font-size: 13px;
-            font-weight: 13px;
+            font-weight: 500;
             border: none;
             padding: 10px 60px;
             border-radius: 6px;
@@ -711,19 +711,7 @@
             }
         }
 
-        /* css pour les liens d'inscriptions pour la page tournoie */
-         /* display: inline-block;
-            padding: 1rem 3rem;
-            background: var(--gradient-1);
-            color: white;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            font-size: 1.1rem;
-            transition: var(--transition);
-            animation: fadeInUp 1s ease-out 0.4s both;
-            border: none;
-            cursor: pointer; */
+    
 
             .links{
                 display: flex;
