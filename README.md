@@ -9,6 +9,7 @@ pour les taches a realise dans ce projet
         -> creation d'une page about 
         ->creation des 4 liens dans la page tournois pour l'inscription (Equipe, spectateur, joeurs)
         -> deploinemnt (hosting)
+        ->verification de la perfermance 
 
 
 
