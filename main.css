@@ -642,22 +642,20 @@
         }
 
         /* css pour la page about */
-        /* .section1{
-            position: relative;
-        } */
 
         .content1{
             display: flex;
             gap: 30px;
         }
-        .content1 img{
+        .content1>div img{
             width: 500px;
             border: 1px solid rgba(0, 255,136, 0.9);
             border-radius: 20px;
             transition: 0.9s;
+            object-fit:fill;
         }
 
-        .content1 p{
+        .content1>div p{
             margin-top: 15px;
             margin-right: 8px;
             line-height: 30px;
@@ -671,33 +669,46 @@
 
         .content2{
             display: flex;
-
+            gap: 40px;    
         }
  
 
-        .content2 img{
+        .content2>div img{
             margin-top: 50px;
             width: 500px;
-            align-self: flex-end;
             border: 1px solid rgba(0, 255,136, 0.9);
             border-radius: 20px;
             transition: 0.9s;
         }
+        .content2>div p{
+            text-align: justify;
+            margin-top: 7rem;
+            line-height: 30px;
+        }
+
+
+        
 
         .content2 p{ 
             margin-top: 15px;
-            margin-right: 8px;
             line-height: 30px;
-            align-self:self-start;
-
-
-
+            justify-self: start;
         }
 
         .content2 img:hover{
             transform: translateY(-10px);
             box-shadow: 0 15px 40px rgba(0, 255, 136, 12);
             border-color: var(--primary-color);
+        }
+
+        @media(max-width: 768px) {
+            .content1{
+                display: block;
+            }
+          
+            .content2{
+                display: block;
+            }
         }
     
 
