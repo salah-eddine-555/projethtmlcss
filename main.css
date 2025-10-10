@@ -710,6 +710,55 @@
                 display: block;
             }
         }
+
+        /* css pour les liens d'inscriptions pour la page tournoie */
+         /* display: inline-block;
+            padding: 1rem 3rem;
+            background: var(--gradient-1);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            animation: fadeInUp 1s ease-out 0.4s both;
+            border: none;
+            cursor: pointer; */
+
+            .links{
+                display: flex;
+                gap: 50px;
+                justify-content: center;
+            }
+           
+            .link1 a{
+                display: inline-block;
+                width: 300px;
+                background: var(--gradient-1);
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 1.1rem;
+                padding: 10px 12px;
+                border-radius: 20px;
+                border: none;
+                transition: 0.9s;
+            }
+        
+            .link1 a:hover{
+                transform: translateY(-10px);
+                background: var(--secondary-color);
+            }
+
+            @media (max-width: 768px){
+                .links {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+            }
+
     
 
 
